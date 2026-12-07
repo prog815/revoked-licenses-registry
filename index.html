@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Реестр аннулированных лицензий профессиональных участников рынка ценных бумаг — справочник</title>
+<meta name="description" content="Справочный снимок реестра аннулированных лицензий профессиональных участников рынка ценных бумаг Банка России. Проверка организации: ИНН, номер лицензии, дата выдачи, дата решения об аннулировании, причина. Поиск по ИНН показывает все лицензии одной организации.">
+<link rel="canonical" href="https://prog815.github.io/revoked-licenses-registry/">
+<meta property="og:title" content="Реестр аннулированных лицензий профессиональных участников рынка ценных бумаг — справочник">
+<meta property="og:description" content="Проверка лицензии участника рынка ценных бумаг по данным Банка России: наименование, ИНН, номер лицензии, дата выдачи, дата решения об аннулировании, причина. Все записи — аннулированные лицензии.">
+<meta property="og:url" content="https://prog815.github.io/revoked-licenses-registry/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" type="image/svg+xml" href="https://prog815.github.io/favicon.svg?v=1.0.0">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Реестр аннулированных лицензий профессиональных участников рынка ценных бумаг",
+  "description": "Справочный снимок открытых данных Банка России об аннулированных лицензиях профессиональных участников рынка ценных бумаг: наименование организации, ИНН, номер лицензии, дата выдачи, срок действия, дата принятия решения об аннулировании, причина (в формулировке ЦБ). У одной организации может быть несколько аннулированных лицензий — поиск по ИНН выводит их все. В выгрузке представлена только дата принятия решения об аннулировании, она может отличаться от даты фактического прекращения действия лицензии.",
+  "url": "https://prog815.github.io/revoked-licenses-registry/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Экосистема «Классик»",
+    "url": "https://prog815.github.io/"
+  },
+  "author": {
+    "@type": "Person",
+    "sameAs": [
+      "https://m.vk.ru/alekseyenin",
+      "https://t.me/AlekseyEnin",
+      "https://max.ru/channel_prog815",
+      "https://www.linkedin.com/in/eavprog/",
+      "https://x.com/EninAleksey"
+    ]
+  }
+}
+</script>
+
+<script>
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  ym(105817342, "init", {
+    clickmap: true,
+    trackLinks: true,
+    accurateTrackBounce: true
+  });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105817342" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SM54ENZHYS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SM54ENZHYS');
+</script>
+
+<script src="https://prog815.github.io/share.js?v=1.0.3" defer></script>
+
+<style>
+  :root{
+    --bg:#f5f7fb; --panel:#ffffff; --ink:#0f172a; --muted:#5b6b7f;
+    --line:#e2e8f0; --brand:#2563eb; --brand-d:#1d4ed8; --accent:#eff6ff;
+    --mark:#fef08a; --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+    --radius:16px; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --od:#7c3aed; --od-bg:#f3e8ff;
+    --ok:#166534; --ok-bg:#dcfce7; --ok-bd:#bbf7d0;
+    --warn:#92400e; --warn-bg:#fef3c7; --warn-bd:#fde68a;
+    --bad:#991b1b; --bad-bg:#fee2e2; --bad-bd:#fecaca;
+    --gray:#475569; --gray-bg:#e2e8f0; --gray-bd:#cbd5e1;
+  }
+  @media(prefers-color-scheme:dark){
+    :root{
+      --bg:#0b1120; --panel:#111a2c; --ink:#e6edf7; --muted:#94a3b8;
+      --line:#1e293b; --brand:#60a5fa; --brand-d:#3b82f6; --accent:rgba(96,165,250,.12);
+      --mark:#854d0e; --od:#a78bfa; --od-bg:rgba(167,139,250,.15);
+      --shadow:0 1px 2px rgba(0,0,0,.4);
+      --ok:#86efac; --ok-bg:rgba(22,101,52,.3); --ok-bd:rgba(22,101,52,.5);
+      --warn:#fbbf24; --warn-bg:rgba(146,64,14,.3); --warn-bd:rgba(146,64,14,.5);
+      --bad:#fca5a5; --bad-bg:rgba(153,27,27,.3); --bad-bd:rgba(153,27,27,.5);
+      --gray:#cbd5e1; --gray-bg:rgba(71,85,105,.28); --gray-bd:rgba(148,163,184,.28);
+    }
+  }
+
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  a{color:var(--brand); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:980px;margin:0 auto;padding:0 14px}
+
+  .klassik-banner{display:block;max-width:1200px;margin:0 auto;padding:8px 16px;text-decoration:none;opacity:.9}
+  .klassik-banner:hover{opacity:1}
+  .klassik-banner img{display:block;width:100%;height:auto}
+
+  header.hero{padding:16px 0 6px}
+  h1{font-size:23px;margin:0 0 4px;letter-spacing:-.02em;line-height:1.25}
+  .sub{color:var(--muted);margin:0 0 12px;font-size:14px}
+
+  .search-container{padding:12px 0 8px;}
+  .searchbar{display:flex; gap:8px; align-items:stretch; flex-wrap:wrap;}
+  .searchbar input[type=text]{
+    flex:1; min-width:220px; font-size:16px; padding:12px 16px;
+    border:1px solid var(--line); border-radius:var(--radius);
+    background:var(--panel); color:var(--ink); outline:none;
+    transition:border-color .2s;
+  }
+  .searchbar input[type=text]:focus{border-color:var(--brand); box-shadow:0 0 0 3px var(--accent)}
+
+  .filters{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:8px;
+    align-items:flex-start;
+  }
+
+  .filters select{
+    flex:0 1 auto;
+    width:auto;
+    min-width:220px;
+    max-width:100%;
+    font-size:14px;
+    padding:10px 12px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:var(--panel);
+    color:var(--ink);
+    outline:none;
+  }
+
+  .filters select:focus{
+    border-color:var(--brand);
+    box-shadow:0 0 0 3px var(--accent);
+  }
+
+  .meta-line{
+    display:flex; justify-content:space-between; align-items:center;
+    margin:12px 2px 8px; font-size:13px; color:var(--muted);
+  }
+  .meta-line .count b{color:var(--ink)}
+  .meta-line .clear-link{color:var(--muted); text-decoration:underline dashed; cursor:pointer}
+  .meta-line .clear-link:hover{color:var(--brand)}
+
+  #status{
+    padding:48px 4px;
+    text-align:center;
+    color:var(--muted);
+    animation:fade-in .25s ease-out;
+  }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  #status .spinner{
+    width:46px; height:46px; border-radius:50%;
+    border:3px solid var(--line);
+    border-top-color:var(--brand);
+    margin:0 auto 16px;
+    animation:spin .85s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #status .loading-text{
+    font-size:15px; font-weight:500; color:var(--ink);
+    margin-bottom:6px;
+  }
+  #status .loading-text .dots span{
+    display:inline-block; opacity:0;
+    animation:dot-pulse 1.4s infinite;
+  }
+  #status .loading-text .dots span:nth-child(2){ animation-delay:.2s; }
+  #status .loading-text .dots span:nth-child(3){ animation-delay:.4s; }
+  @keyframes dot-pulse {
+    0%, 60%, 100% { opacity: 0; }
+    30% { opacity: 1; }
+  }
+  #status .substatus{
+    font-size:12px; color:var(--muted);
+    margin-top:4px;
+  }
+  #status .err{color:#e11d48; font-weight:500;}
+
+  #results{display:flex; flex-direction:column; gap:12px; padding-bottom:8px}
+
+  .card{
+    background:var(--panel); border:1px solid var(--line);
+    border-radius:var(--radius); padding:16px;
+    box-shadow:var(--shadow); position:relative;
+    transition:border-color .2s;
+    border-left:3px solid var(--bad);
+  }
+  .card:hover{border-color:var(--brand); border-left-color:var(--bad)}
+  .card.highlight{border-color:var(--brand); box-shadow:0 0 0 2px var(--accent), var(--shadow); border-left-color:var(--brand)}
+
+  .group-header{
+    font-size:12px; font-weight:600; color:var(--muted);
+    margin-bottom:8px; padding-bottom:6px;
+    border-bottom:1px dashed var(--line);
+    text-transform:uppercase; letter-spacing:.04em;
+  }
+
+  .row1{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px}
+
+  .id-badge{
+    font-family:var(--mono); font-size:12px; font-weight:600;
+    background:var(--accent); color:var(--brand-d);
+    border:1px solid var(--line); border-radius:6px;
+    padding:2px 8px; cursor:pointer;
+  }
+  .id-badge:hover{border-color:var(--brand)}
+
+  .license-badge{
+    font-family:var(--mono); font-size:13px; font-weight:600;
+    background:var(--bad-bg); color:var(--bad);
+    border:1px solid var(--bad-bd); border-radius:8px;
+    padding:4px 10px; cursor:pointer;
+  }
+  .license-badge:hover{border-color:var(--bad)}
+
+  .type-badge{
+    font-size:11px; font-weight:600; border-radius:999px; padding:2px 10px;
+    border:1px solid var(--bad-bd); background:var(--bad-bg); color:var(--bad);
+  }
+
+  .name{
+    font-size:18px; font-weight:700; line-height:1.35; margin-bottom:8px; color:var(--ink);
+  }
+
+  .warn-block{
+    background:var(--bad-bg); color:var(--bad); border:1px solid var(--bad-bd);
+    border-radius:10px; padding:10px 14px; margin-bottom:12px; font-size:13px; line-height:1.5; font-weight:500;
+  }
+
+  .reason-block{
+    background:var(--warn-bg); color:var(--warn); border:1px solid var(--warn-bd);
+    border-radius:10px; padding:10px 14px; margin-bottom:12px; font-size:13px; line-height:1.5;
+  }
+  .reason-block .reason-label{font-weight:600; margin-bottom:2px}
+
+  .details-grid{
+    display:grid; grid-template-columns:1fr; gap:6px; font-size:13px; margin-bottom:12px;
+  }
+  .details-grid .lbl{color:var(--muted)}
+  .details-grid .val{font-weight:500}
+
+  mark{background:var(--mark); color:inherit; border-radius:2px; padding:0 1px}
+
+  .actions{
+    display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+    padding-top:12px; border-top:1px dashed var(--line);
+  }
+  .action-btn{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:12px; font-weight:500; color:var(--muted);
+    background:transparent; border:1px solid transparent;
+    border-radius:6px; padding:4px 8px; cursor:pointer;
+    transition:all .2s; font-family:inherit;
+  }
+  .action-btn:hover{background:var(--accent); color:var(--brand-d); border-color:var(--accent)}
+  .action-btn[aria-disabled="true"]{opacity:.55; cursor:not-allowed}
+
+  .share-slot{display:inline-flex}
+  .share-slot klassik-share{display:inline-flex; align-items:center}
+
+  .noresult{
+    padding:32px 4px; text-align:center; color:var(--muted); line-height:1.6;
+  }
+  .noresult_actions{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:12px; flex-direction:column; align-items:center}
+
+  .more{
+    display:block; width:100%; margin:16px 0; padding:14px;
+    font-size:14px; font-weight:600; border:1px solid var(--line);
+    border-radius:var(--radius); background:var(--panel);
+    color:var(--brand); cursor:pointer;
+  }
+  .more:hover{border-color:var(--brand); background:var(--accent)}
+  .more[hidden]{display:none!important}
+
+  footer{margin:40px 0; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+  footer .stats{margin:0 0 4px; font-weight:500; color:var(--ink)}
+  footer .date-line{margin:0 0 16px; font-size:12px}
+  footer .links{display:flex; flex-direction:column; gap:12px}
+  footer .row-label{font-size:12px; color:var(--muted); margin-bottom:2px}
+  footer a{color:var(--brand)}
+
+  footer .disc{
+    font-size:12px; margin-top:16px; line-height:1.55;
+    background:var(--od-bg); border:1px solid rgba(124,58,237,.2);
+    border-radius:10px; padding:12px 14px; color:var(--ink);
+  }
+
+  .fab{
+    position:fixed; right:20px; width:44px; height:44px; border-radius:50%;
+    border:1px solid var(--line); background:var(--panel); color:var(--brand-d);
+    font-size:20px; cursor:pointer; box-shadow:var(--shadow);
+    display:none; align-items:center; justify-content:center; z-index:40;
+  }
+  .fab.up{bottom:80px} .fab.down{bottom:24px} .fab.show{display:flex}
+
+  .toast{
+    position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(20px);
+    background:var(--ink); color:var(--bg); padding:10px 16px; border-radius:99px;
+    font-size:13px; font-weight:500; opacity:0; pointer-events:none;
+    transition:opacity .2s, transform .2s; z-index:60;
+  }
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  .noscript-msg{
+    background:#fff3cd; color:#856404; padding:15px; border-radius:8px;
+    margin:20px 0; border:1px solid #ffeeba;
+  }
+
+  @media(max-width:640px){
+    .filters{
+      flex-direction:column;
+      align-items:flex-start;
+    }
+    .filters select{
+      min-width:min(100%, 280px);
+      max-width:100%;
+      width:auto;
+    }
+  }
+</style>
+</head>
+<body>
+
+<a class="klassik-banner" href="https://prog815.github.io/" title="На главную — все справочники">
+  <img src="https://prog815.github.io/banner.svg?v=1.0.1" alt="Экосистема «Классик» — все справочники">
+</a>
+
+<div class="wrap">
+  <header class="hero">
+    <h1>Реестр аннулированных лицензий</h1>
+    <p class="sub">Справочный снимок реестра Банка России. Проверьте участника рынка ценных бумаг: введите ИНН, номер лицензии или название организации — увидите, когда и по какой причине ЦБ принял решение об аннулировании. Одна организация может иметь несколько аннулированных лицензий.</p>
+  </header>
+
+  <noscript>
+    <div class="noscript-msg">
+      Для работы поиска и отображения карточек необходим JavaScript.
+    </div>
+  </noscript>
+
+  <div class="search-container">
+    <div class="searchbar">
+      <input id="q" type="text" autocomplete="off" spellcheck="false"
+             placeholder="Введите ИНН, номер лицензии или название организации..."
+             title="Точный поиск: 10 цифр — ИНН (все лицензии организации), формат XXX-XXXXX-XXXXXX — номер лицензии. Причина аннулирования выбирается фильтром ниже.">
+    </div>
+    <div class="filters">
+      <select id="reason-filter" title="Фильтр по причине аннулирования"></select>
+    </div>
+  </div>
+
+  <div class="meta-line">
+    <div class="count" id="count">Загрузка...</div>
+    <div class="clear-link" id="clear-all" style="display:none" title="Сбросить поиск и фильтр">Очистить</div>
+  </div>
+
+  <div id="status">
+    <div class="spinner" aria-hidden="true"></div>
+    <div class="loading-text">
+      <span id="loading-text">Загрузка реестра аннулированных лицензий</span><span class="dots"><span>.</span><span>.</span><span>.</span></span>
+    </div>
+    <div class="substatus">Файл ~180 КБ. Обычно несколько секунд.</div>
+  </div>
+
+  <div id="results"></div>
+
+  <button class="more" id="more" hidden>Показать ещё</button>
+
+  <footer>
+    <p class="stats" id="footstats">Справочный снимок Реестра аннулированных лицензий.</p>
+    <p class="date-line" id="footdate"></p>
+
+    <div class="links">
+      <div>
+        <div class="row-label">Источник данных (машиночитаемый снимок):</div>
+        <a href="https://www.cbr.ru/vfs/finmarkets/files/supervision/list_unlicensing.xlsx" target="_blank" rel="noopener">Банк России — Реестр аннулированных лицензий (Excel)</a>
+      </div>
+      <div>
+        <div class="row-label">Первоисточники для сверки:</div>
+        <a href="https://www.cbr.ru/registries/rcb/list_unlic/" target="_blank" rel="noopener">Реестр аннулированных лицензий на сайте Банка России</a> ·
+        <a href="https://github.com/prog815/revoked-licenses-registry#readme" target="_blank" rel="noopener" title="Исходный код и описание справочника (откроется текст README)">О справочнике</a>
+      </div>
+      <div>
+        <div class="row-label">Смежные справочники:</div>
+        <a href="https://prog815.github.io/brokers-registry/" target="_blank" rel="noopener" title="Реестр лицензий брокеров">Брокеры</a> ·
+        <a href="https://prog815.github.io/uk-licenses-registry/" target="_blank" rel="noopener" title="Реестр лицензий управляющих компаний">УК</a> ·
+        <a href="https://prog815.github.io/pif-registry/" target="_blank" rel="noopener" title="Реестр паевых инвестиционных фондов">ПИФ</a> ·
+        <a href="https://prog815.github.io/npf-licenses-registry/" target="_blank" rel="noopener" title="Реестр лицензий НПФ">НПФ</a> ·
+        <a href="https://prog815.github.io/kpk-registry/" target="_blank" rel="noopener" title="Государственный реестр КПК">КПК</a>
+      </div>
+      <div>
+        <div class="row-label">Экосистема проектов:</div>
+        <a href="https://prog815.github.io/" target="_blank" rel="noopener" title="Перейти на центральный хаб «Классик»">Центральный хаб «Классик»</a>
+      </div>
+      <div>
+        <div class="row-label">Обсуждение проекта и обратная связь:</div>
+        <a href="https://m.vk.ru/alekseyenin" target="_blank" rel="me noopener">ВКонтакте</a> ·
+        <a href="https://t.me/AlekseyEnin" target="_blank" rel="me noopener">Telegram</a> ·
+        <a href="https://max.ru/channel_prog815" target="_blank" rel="me noopener">MAX</a> ·
+        <a href="https://www.linkedin.com/in/eavprog/" target="_blank" rel="me noopener">LinkedIn</a> ·
+        <a href="https://x.com/EninAleksey" target="_blank" rel="me noopener">X</a>
+      </div>
+    </div>
+
+    <p class="disc">
+      Справочный снимок реестра аннулированных лицензий профессиональных участников рынка ценных бумаг Банка России.<br><br>
+      Главный сценарий — проверить, принимал ли ЦБ решение об аннулировании конкретной лицензии или всех лицензий организации. Если лицензия по старому договору не находится среди действующих, здесь видно дату решения и его причину.<br><br>
+      У одной организации может быть несколько аннулированных лицензий (разные виды профессиональной деятельности). Поиск по ИНН выводит их все. Каждая запись — отдельная лицензия, а не отдельная организация.<br><br>
+      В выгрузке Банка России присутствует только <b>дата принятия решения об аннулировании</b> — она может отличаться от даты фактического прекращения действия лицензии (например, ЦБ принял решение в ноябре, а прекращение назначил на январь следующего года). Дату прекращения действия справочник не публикует, так как в исходной выгрузке этой колонки нет.<br><br>
+      Это реестр аннулированных лицензий. Действующие лицензии профессиональных участников (брокеров, дилеров, управляющих, депозитариев, регистраторов) Банк России ведёт отдельными реестрами.<br><br>
+      Данные обновляются ежедневно.
+    </p>
+  </footer>
+</div>
+
+<button class="fab up" id="fabUp" title="Прокрутить страницу в начало">↑</button>
+<button class="fab down" id="fabDown" title="Прокрутить страницу в конец">↓</button>
+<div class="toast" id="toast">Скопировано</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var PAGE = 20;
+  var DATA = [];
+  var META = null;
+  var ACT_DATE = '—';
+  var activeDeepLinkCode = null;
+  var view = { list: [], shown: 0 };
+  var loadingInterval = null;
+  var currentParsed = [];
+  var currentPureId = false;
+
+  var DEFAULT_REASON = 'Любая';
+  var ALL_REASON = 'Любая';
+
+  // Номера лицензий: формат XXX-XXXXX-XXXXXX (3-5-6 цифр с дефисами)
+  var LICENSE_NUM_RE = /^\d{3}-\d{5}-\d{6}$/;
+
+  // Данные с хаба (тот же origin => CORS не нужен)
+  var HUB_DATA = 'https://prog815.github.io/data/revoked_licenses/';
+
+  var els = {
+    q: document.getElementById('q'),
+    reasonFilter: document.getElementById('reason-filter'),
+    clearAll: document.getElementById('clear-all'),
+    count: document.getElementById('count'),
+    status: document.getElementById('status'),
+    loadingText: document.getElementById('loading-text'),
+    results: document.getElementById('results'),
+    more: document.getElementById('more'),
+    footstats: document.getElementById('footstats'),
+    footdate: document.getElementById('footdate'),
+    fabUp: document.getElementById('fabUp'),
+    fabDown: document.getElementById('fabDown'),
+    toast: document.getElementById('toast')
+  };
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  function escRe(s){ return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function normName(s){ return String(s == null ? '' : s).toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim(); }
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+  function plural(n, one, few, many){
+    var m10 = n % 10, m100 = n % 100;
+    if(m10 === 1 && m100 !== 11) return one;
+    if(m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+    return many;
+  }
+
+  function formatDate(s){
+    if(!s) return '';
+    s = String(s).trim();
+    if(s.indexOf('T') !== -1) s = s.split('T')[0];
+    if(/^\d{2}\.\d{2}\.\d{4}$/.test(s)) return s;
+    var p = s.split('-');
+    if(p.length === 3 && /^\d{4}$/.test(p[0]) && /^\d{2}$/.test(p[1]) && /^\d{2}$/.test(p[2])) {
+      return p[2] + '.' + p[1] + '.' + p[0];
+    }
+    return s;
+  }
+
+  function highlight(text, tokens){
+    if(!tokens || !tokens.length || !text) return esc(text);
+    var html = esc(text);
+    for(var i=0; i<tokens.length; i++){
+      var t = tokens[i];
+      if(!t) continue;
+      var re = new RegExp('(' + escRe(esc(t)) + ')', 'gi');
+      html = html.replace(re, '<mark>$1</mark>');
+    }
+    return html;
+  }
+
+  function mapRecord(it){
+    return {
+      id: String(it['ID'] || '').trim(),
+      inn: String(it['ИНН'] || '').trim(),
+      name: String(it['Наименование'] || '').trim(),
+      license: String(it['Номер лицензии'] || '').trim(),
+      issue_date: String(it['Дата выдачи'] || '').trim(),
+      term: String(it['Срок действия'] || '').trim(),
+      decision_date: String(it['Дата решения'] || '').trim(),
+      reason: String(it['Причина'] || '').trim(),
+      extra: String(it['Дополнительно'] || '').trim()
+    };
+  }
+
+  function parseQuery(q){
+    var rawTokens = String(q == null ? '' : q).trim().split(/\s+/).filter(Boolean);
+    return rawTokens.map(function(raw){
+      var t = String(raw || '').trim();
+      if(/^\d{10}$/.test(t)) return { inn: t };
+      if(LICENSE_NUM_RE.test(t)) return { license: t };
+      return { text: normName(t) };
+    });
+  }
+
+  function isPureId(parsed){
+    return parsed.length === 1 && (parsed[0].inn || parsed[0].license);
+  }
+
+  // Haystack для аннулированных лицензий: ИНН, наименование, номер лицензии, дата выдачи, срок, дата решения, причина, дополнительно.
+  function recordBlob(r){
+    var parts = [
+      r.id, r.inn, r.name, r.license,
+      r.issue_date, formatDate(r.issue_date),
+      r.term,
+      r.decision_date, formatDate(r.decision_date),
+      r.reason, r.extra
+    ];
+    return normName(parts.join(' '));
+  }
+
+  function recordMatches(r, parsed){
+    var blob = r.blob || recordBlob(r);
+    for(var i=0; i<parsed.length; i++){
+      var p = parsed[i];
+      if(p.inn){
+        if(r.inn !== p.inn) return false;
+      } else if(p.license){
+        if(r.license !== p.license) return false;
+      } else {
+        if(blob.indexOf(p.text) === -1) return false;
+      }
+    }
+    return true;
+  }
+
+  function passesFilter(r){
+    var reason = els.reasonFilter.value || ALL_REASON;
+    if(reason === ALL_REASON) return true;
+    return r.reason === reason;
+  }
+
+  function filterActive(){
+    return (els.reasonFilter.value || ALL_REASON) !== DEFAULT_REASON;
+  }
+
+  function optionHTML(value){
+    return '<option value="' + esc(value) + '">' + esc(value) + '</option>';
+  }
+
+  function populateReasonFilter(){
+    var reasons = {};
+    for(var i=0; i<DATA.length; i++){
+      var r = DATA[i].reason;
+      if(r) reasons[r] = (reasons[r] || 0) + 1;
+    }
+
+    // Порядок: самые частые причины сверху
+    var list = Object.keys(reasons).sort(function(a,b){
+      return reasons[b] - reasons[a];
+    });
+
+    var html = optionHTML(ALL_REASON);
+    for(var j=0; j<list.length; j++){
+      html += '<option value="' + esc(list[j]) + '">' + esc(list[j]) + ' (' + fmt(reasons[list[j]]) + ')</option>';
+    }
+    els.reasonFilter.innerHTML = html;
+    els.reasonFilter.value = DEFAULT_REASON;
+    if(els.reasonFilter.value !== DEFAULT_REASON){
+      els.reasonFilter.selectedIndex = 0;
+    }
+  }
+
+  var LOADING_PHASES = [
+    'Загрузка реестра аннулированных лицензий',
+    'Распаковка данных',
+    'Подготовка справочника'
+  ];
+  var loadingIdx = 0;
+
+  function startLoadingTicker(){
+    stopLoadingTicker();
+    loadingInterval = setInterval(function(){
+      if(!els.loadingText || !els.loadingText.isConnected){
+        stopLoadingTicker();
+        return;
+      }
+      loadingIdx = (loadingIdx + 1) % LOADING_PHASES.length;
+      els.loadingText.textContent = LOADING_PHASES[loadingIdx];
+    }, 1500);
+  }
+  function stopLoadingTicker(){
+    if(loadingInterval){
+      clearInterval(loadingInterval);
+      loadingInterval = null;
+    }
+  }
+
+  async function loadJsonGz(url){
+    var r = await fetch(url, { cache: 'no-cache' });
+    if(!r.ok) throw new Error('HTTP ' + r.status);
+    if(typeof DecompressionStream === 'undefined') throw new Error('DecompressionStream не поддерживается браузером');
+    var decompressed = r.body.pipeThrough(new DecompressionStream('gzip'));
+    var text = await new Response(decompressed).text();
+    return JSON.parse(text);
+  }
+
+  function syncCodeToUrl(code){
+    var url = new URL(window.location);
+    if(code) url.searchParams.set('code', code);
+    else url.searchParams.delete('code');
+    history.replaceState(null, '', url.toString());
+  }
+  function clearCodeFromUrl(){ syncCodeToUrl(null); }
+
+  function updateClearVisibility(){
+    var hasQuery = String(els.q.value || '').length > 0;
+    var hasCode = !!activeDeepLinkCode;
+    els.clearAll.style.display = (hasQuery || hasCode || filterActive()) ? 'block' : 'none';
+  }
+
+  function buildHighlightTokens(){
+    var raw = String(els.q.value || '').trim().split(/\s+/).filter(Boolean);
+    var extra = [];
+    for(var i=0; i<currentParsed.length; i++){
+      var p = currentParsed[i];
+      if(p.inn) extra.push(p.inn);
+      else if(p.license) extra.push(p.license);
+    }
+    return raw.concat(extra).filter(Boolean);
+  }
+
+  async function boot(){
+    try{
+      startLoadingTicker();
+
+      var raw = await loadJsonGz(HUB_DATA + 'revoked_licenses.json.gz');
+      META = await loadJsonGz(HUB_DATA + 'revoked_licenses_meta.json.gz');
+
+      if(!Array.isArray(raw)) throw new Error('bad data shape');
+
+      DATA = raw.map(mapRecord);
+
+      for(var i=0; i<DATA.length; i++){
+        DATA[i].blob = recordBlob(DATA[i]);
+      }
+
+      populateReasonFilter();
+
+      if(META){
+        ACT_DATE = formatDate(META.actualization_date || '—') || '—';
+        var n = Number(META.records_count || DATA.length);
+        var baseStats = 'В справочнике ' + fmt(n) + ' ' + plural(n, 'запись', 'записи', 'записей') + ' — все аннулированные.';
+
+        var uniqueOrgs = {};
+        var reasons = {};
+        for(var k=0; k<DATA.length; k++){
+          if(DATA[k].inn) uniqueOrgs[DATA[k].inn] = 1;
+          if(DATA[k].reason) reasons[DATA[k].reason] = (reasons[DATA[k].reason] || 0) + 1;
+        }
+        var orgCount = Object.keys(uniqueOrgs).length;
+        var reasonCount = Object.keys(reasons).length;
+
+        var parts = [];
+        parts.push(fmt(orgCount) + ' ' + plural(orgCount, 'уникальная организация', 'уникальные организации', 'уникальных организаций'));
+        parts.push(fmt(reasonCount) + ' ' + plural(reasonCount, 'причина', 'причины', 'причин') + ' аннулирования');
+
+        els.footstats.textContent = baseStats + ' ' + parts.join(' · ') + '.';
+        els.footdate.textContent = 'Данные актуальны на: ' + ACT_DATE;
+      }
+
+      stopLoadingTicker();
+      els.status.style.display = 'none';
+
+      var urlParams = new URLSearchParams(window.location.search);
+      var codeParam = urlParams.get('code');
+      var qParam = urlParams.get('q');
+
+      if(codeParam){
+        var found = DATA.filter(function(r){ return r.id === codeParam; });
+        if(found.length){
+          activeDeepLinkCode = codeParam;
+          els.reasonFilter.value = ALL_REASON;
+        } else {
+          els.q.value = codeParam;
+        }
+      } else if(qParam){
+        els.q.value = qParam;
+      }
+
+      if(!activeDeepLinkCode){
+        currentParsed = parseQuery(els.q.value);
+        currentPureId = isPureId(currentParsed);
+        if(currentPureId){
+          els.reasonFilter.value = ALL_REASON;
+        }
+      }
+
+      runSearch();
+    }catch(err){
+      console.error(err);
+      stopLoadingTicker();
+      els.status.innerHTML = '<div class="err">Ошибка загрузки: ' + esc(err.message) + '</div>' +
+        '<div style="margin-top:12px"><button class="action-btn" onclick="location.reload()">Повторить</button></div>';
+    }
+  }
+
+  function runSearch(){
+    if(activeDeepLinkCode){
+      view.list = DATA.filter(function(r){ return r.id === activeDeepLinkCode; });
+      currentParsed = [];
+      currentPureId = false;
+    } else {
+      currentParsed = parseQuery(els.q.value);
+      currentPureId = isPureId(currentParsed);
+      view.list = DATA.filter(function(r){
+        return recordMatches(r, currentParsed) && (currentPureId || passesFilter(r));
+      });
+    }
+
+    view.shown = 0;
+    els.results.innerHTML = '';
+    renderCount();
+    renderMore();
+    appendPage();
+    updateClearVisibility();
+  }
+
+  function renderCount(){
+    var total = view.list.length;
+    var shown = Math.min(view.shown, total);
+    els.count.innerHTML = 'Найдено: <b>' + fmt(total) + '</b> · Показано: <b>' + fmt(shown) + '</b>';
+  }
+
+  function renderMore(){
+    var total = view.list.length;
+    var shown = Math.min(view.shown, total);
+    if(shown >= total || total === 0){
+      els.more.hidden = true;
+    } else {
+      els.more.hidden = false;
+      els.more.textContent = 'Показать ещё +' + PAGE + ' (показано ' + fmt(shown) + ' из ' + fmt(total) + ')';
+    }
+  }
+
+  function noResultHTML(){
+    var msg = 'Не найдено в выгрузке на ' + esc(ACT_DATE) + '.';
+
+    if(currentPureId){
+      var p0 = currentParsed[0];
+      if(p0.inn){
+        msg += '<br>Запрос «' + esc(p0.inn) + '» похож на ИНН.';
+        msg += '<br>Это реестр аннулированных лицензий. Возможно, у организации нет аннулированных лицензий (проверьте в реестрах действующих участников — брокеров, УК, депозитариев), или указан другой ИНН.';
+      } else if(p0.license){
+        msg += '<br>Запрос «' + esc(p0.license) + '» похож на номер лицензии.';
+        msg += '<br>Возможно, номер указан неверно или лицензия ещё действует.';
+      }
+    } else if(filterActive()){
+      msg += '<br>Возможно, записи скрыты текущим фильтром.';
+      msg += '<div class="noresult_actions">';
+      msg += '<button type="button" class="action-btn" data-action="all-reasons">Показать все причины</button>';
+      msg += '<button type="button" class="action-btn" data-action="clear-all">Сбросить всё</button>';
+      msg += '</div>';
+    } else {
+      msg += '<br>Попробуйте изменить запрос: ИНН, номер лицензии или название организации.';
+    }
+
+    return '<div class="noresult">' + msg + '</div>';
+  }
+
+  function appendPage(){
+    var total = view.list.length;
+    if(total === 0){
+      els.results.innerHTML = noResultHTML();
+      renderCount();
+      renderMore();
+      return;
+    }
+
+    var end = Math.min(view.shown + PAGE, total);
+    var html = [];
+    var queryTokens = buildHighlightTokens();
+
+    // Группировка по ИНН при чистом ИНН-запросе
+    var groupByInn = currentParsed.length === 1 && currentParsed[0].inn;
+    var lastInn = null;
+
+    for(var i=view.shown; i<end; i++){
+      var r = view.list[i];
+      if(groupByInn && r.inn !== lastInn){
+        if(lastInn !== null) html.push('</div>');
+        html.push('<div class="group-header" title="Все аннулированные лицензии одной организации">🏢 Организация: ' + esc(r.name) + ' (ИНН ' + esc(r.inn) + ')</div>');
+        html.push('<div class="grouped-cards" style="display:flex; flex-direction:column; gap:12px;">');
+        lastInn = r.inn;
+      }
+      html.push(cardHTML(r, queryTokens));
+    }
+    if(groupByInn && lastInn !== null) html.push('</div>');
+
+    els.results.insertAdjacentHTML('beforeend', html.join(''));
+
+    bindShareButtons();
+
+    view.shown = end;
+    renderCount();
+    renderMore();
+  }
+
+  function bindShareButtons(){
+    if(!window.customElements || !customElements.get('klassik-share')){
+      return;
+    }
+    var slots = els.results.querySelectorAll('.share-slot');
+    for(var j=0; j<slots.length; j++){
+      var fallback = slots[j].querySelector('.btn-share-fallback');
+      if(!fallback) continue;
+
+      var shareText = slots[j].getAttribute('data-share-text');
+
+      var el = document.createElement('klassik-share');
+      el.setAttribute('catalog', 'revoked-licenses-registry');
+      el.setAttribute('title', 'Реестр аннулированных лицензий');
+      el.setAttribute('text', shareText);
+      el.setAttribute('url', '');
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'action-btn';
+      btn.title = 'Поделиться этой записью';
+      btn.setAttribute('aria-label', 'Поделиться записью');
+      btn.textContent = '📤 Поделиться';
+
+      el.appendChild(btn);
+      slots[j].replaceChild(el, fallback);
+    }
+  }
+
+  if(window.customElements){
+    customElements.whenDefined('klassik-share').then(bindShareButtons);
+  }
+
+  function detailRow(lbl, val, title, queryTokens){
+    if(!val) return '';
+    return '<div title="' + esc(title) + '"><span class="lbl">' + esc(lbl) + '</span> <span class="val">' + highlight(val, queryTokens) + '</span></div>';
+  }
+
+  function detailDateRow(lbl, val, title, queryTokens){
+    var d = formatDate(val);
+    if(!d) return '';
+    return '<div title="' + esc(title) + '"><span class="lbl">' + esc(lbl) + '</span> <span class="val">' + highlight(d, queryTokens) + '</span></div>';
+  }
+
+  function cardHTML(r, queryTokens){
+    var isHighlight = (r.id === activeDeepLinkCode);
+
+    var shareUrl = window.location.origin + window.location.pathname + '?code=' + encodeURIComponent(r.id);
+    var shareLines = [
+      r.name,
+      'Лицензия: ' + r.license,
+      shareUrl,
+      'Статус: АННУЛИРОВАНА'
+    ];
+    if(r.inn) shareLines.push('ИНН: ' + r.inn);
+    if(r.issue_date) shareLines.push('Дата выдачи: ' + formatDate(r.issue_date));
+    if(r.term) shareLines.push('Срок действия: ' + r.term);
+    if(r.decision_date) shareLines.push('Дата решения об аннулировании: ' + formatDate(r.decision_date));
+    if(r.reason) shareLines.push('Причина: ' + r.reason);
+    if(r.extra) shareLines.push('Дополнительно: ' + r.extra);
+    shareLines.push('Источник: Банк России, выгрузка на ' + ACT_DATE);
+    var shareText = shareLines.join('\n');
+
+    var details = [];
+
+    if(r.inn){
+      details.push('<div title="Идентификационный номер налогоплательщика"><span class="lbl">ИНН:</span> <span class="val">' + highlight(r.inn, queryTokens) + '</span></div>');
+    }
+    details.push(detailDateRow('Дата выдачи:', r.issue_date, 'Дата выдачи лицензии', queryTokens));
+    if(r.term){
+      details.push(detailRow('Срок действия:', r.term, 'Срок действия лицензии', queryTokens));
+    }
+    details.push(detailDateRow('Дата решения об аннулировании:', r.decision_date, 'Дата принятия Банком России решения об аннулировании (может отличаться от даты прекращения действия)', queryTokens));
+    if(r.extra){
+      details.push(detailRow('Дополнительно:', r.extra, 'Дополнительные сведения из выгрузки ЦБ', queryTokens));
+    }
+
+    var warnHtml = '<div class="warn-block" title="Лицензия аннулирована Банком России">⚠️ Лицензия аннулирована.<br>Дата решения: ' + esc(formatDate(r.decision_date) || '—') + '</div>';
+
+    var reasonHtml = '';
+    if(r.reason){
+      reasonHtml = '<div class="reason-block" title="Причина аннулирования в формулировке Банка России">' +
+        '<div class="reason-label">Причина аннулирования:</div>' +
+        '<div>' + highlight(r.reason, queryTokens) + '</div>' +
+      '</div>';
+    }
+
+    var cardClass = 'card';
+    if(isHighlight) cardClass += ' highlight';
+
+    return '<article class="' + cardClass + '">' +
+      '<div class="row1">' +
+        '<span class="id-badge" data-id="' + esc(r.inn) + '" title="ИНН организации — нажмите, чтобы скопировать">ИНН: ' + highlight(r.inn, queryTokens) + '</span>' +
+        '<span class="type-badge" title="Аннулированная лицензия профессионального участника рынка ценных бумаг">📜 АННУЛИРОВАНА</span>' +
+      '</div>' +
+      '<div class="name" title="Наименование организации">' + highlight(r.name, queryTokens) + '</div>' +
+      '<div class="license-badge" data-license="' + esc(r.license) + '" title="Номер лицензии — нажмите, чтобы скопировать">' + highlight(r.license, queryTokens) + '</div>' +
+      warnHtml +
+      reasonHtml +
+      '<div class="details-grid">' + details.filter(Boolean).join('') + '</div>' +
+      '<div class="actions">' +
+        '<div class="share-slot" data-id="' + esc(r.id) + '" data-share-text="' + esc(shareText) + '" title="Поделиться карточкой">' +
+          '<button type="button" class="action-btn btn-share-fallback" data-id="' + esc(r.id) + '" title="Поделиться этой записью" aria-label="Поделиться записью">📤 Поделиться</button>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  var debTimer = null;
+  els.q.addEventListener('input', function(){
+    activeDeepLinkCode = null;
+    clearCodeFromUrl();
+    clearTimeout(debTimer);
+    debTimer = setTimeout(runSearch, 180);
+  });
+
+  els.reasonFilter.addEventListener('change', function(){
+    activeDeepLinkCode = null;
+    clearCodeFromUrl();
+    runSearch();
+  });
+
+  function clearAllAction(){
+    els.q.value = '';
+    els.reasonFilter.value = DEFAULT_REASON;
+    activeDeepLinkCode = null;
+    clearCodeFromUrl();
+    runSearch();
+    els.q.focus();
+  }
+
+  els.clearAll.addEventListener('click', clearAllAction);
+  els.more.addEventListener('click', appendPage);
+
+  els.results.addEventListener('click', function(ev){
+    var idBadge = ev.target.closest('.id-badge');
+    if(idBadge){
+      var id = idBadge.getAttribute('data-id');
+      navigator.clipboard.writeText(id).then(function(){
+        showToast('Скопировано: ' + id);
+        try { if(window.ym) window.ym(105817342, 'reachGoal', 'revoked_licenses_copy_id'); } catch(e){}
+        try { if(window.gtag) window.gtag('event', 'copy_id', { id: id, registry: 'revoked_licenses', kind: 'inn' }); } catch(e){}
+      }).catch(function(){
+        showToast('Не удалось скопировать');
+      });
+      return;
+    }
+
+    var licBadge = ev.target.closest('.license-badge');
+    if(licBadge){
+      var lic = licBadge.getAttribute('data-license');
+      navigator.clipboard.writeText(lic).then(function(){
+        showToast('Скопировано: ' + lic);
+        try { if(window.ym) window.ym(105817342, 'reachGoal', 'revoked_licenses_copy_id'); } catch(e){}
+        try { if(window.gtag) window.gtag('event', 'copy_id', { id: lic, registry: 'revoked_licenses', kind: 'license' }); } catch(e){}
+      }).catch(function(){
+        showToast('Не удалось скопировать');
+      });
+      return;
+    }
+
+    var actionBtn = ev.target.closest('[data-action]');
+    if(actionBtn){
+      var action = actionBtn.getAttribute('data-action');
+      if(action === 'all-reasons'){
+        els.reasonFilter.value = ALL_REASON;
+        runSearch();
+      } else if(action === 'clear-all'){
+        clearAllAction();
+      }
+    }
+  });
+
+  var toastTimer = null;
+  function showToast(msg){
+    els.toast.textContent = msg;
+    els.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ els.toast.classList.remove('show'); }, 1800);
+  }
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    els.fabUp.classList.toggle('show', y > 300);
+    els.fabDown.classList.toggle('show', y > 300 && y < max - 40);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  els.fabUp.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  els.fabDown.addEventListener('click', function(){ window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }); });
+
+  boot();
+})();
+</script>
+</body>
+</html>
